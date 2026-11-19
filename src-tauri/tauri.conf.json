@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "FlashGameDownloader",
+  "version": "0.1.0",
+  "identifier": "org.flashbox.downloader",
+  "build": { "beforeDevCommand": "npm run dev", "beforeBuildCommand": "npm run build", "devUrl": "http://127.0.0.1:1441", "frontendDist": "../dist" },
+  "app": {
+    "windows": [{ "label": "main", "title": "FlashGameDownloader", "width": 980, "height": 720, "minWidth": 980, "maxWidth": 980, "minHeight": 720, "maxHeight": 720, "resizable": false, "maximizable": false, "fullscreen": false, "center": true, "dragDropEnabled": false }],
+    "security": { "capabilities": ["main"], "csp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' ipc: http://ipc.localhost; object-src 'none'; frame-src 'none'" }
+  },
+  "bundle": { "active": false, "icon": ["../../assets/native/icon.ico"] }
+}

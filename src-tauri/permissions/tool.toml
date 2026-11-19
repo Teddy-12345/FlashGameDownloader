@@ -1,0 +1,4 @@
+[[permission]]
+identifier = "allow-tool-request"
+description = "调用本地整理工具的固定操作"
+commands.allow = ["tool_request"]

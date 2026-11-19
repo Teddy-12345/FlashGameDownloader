@@ -1,0 +1,1 @@
+{"main":{"identifier":"main","description":"仅本地工具主窗口可访问整理内核","local":true,"windows":["main"],"permissions":["core:default","allow-tool-request"]}}
